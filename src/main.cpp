@@ -65,7 +65,7 @@ void setup() {
 void loop() {
   // put your main code here, to run repeatedly:
   serverClient = server.client();
-  server.handleClient();
+  server.handleCliplatform ent();
   switchBuiltInLED(redLED, redLedStatus);    // Set it to Led status
   switchBuiltInLED(blueLED, lightBulbStatus);  // Set it to Led status
   digitalWrite(lightBulb, lightBulbStatus);  // Set the bulb accordingly
